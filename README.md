@@ -19,9 +19,9 @@ This repository starts from the merged CSV.
 | `improved_workflow.py` | Workflow wrapper: runs the analysis, saves manual exclusions, exports plot-ready tables |
 | `cell_review_jupyter.py` | Interactive trace-by-trace review used for manual curation |
 | `PIP_FUCCI_analysis.ipynb` | Notebook that runs the full analysis for one genotype |
-| `exclusions/<genotype>.json` | Cells excluded during manual review for the published analysis |
+| `exclusions/<genotype>.json` | Cells excluded during manual review for the analysis |
 | `data/` | Input data: single-cell intensity traces for each genotype, and the list of imaged fields (see `data/README.md`) |
-| `published_results/<genotype>/` | Analysis results reported in the paper (see `data/README.md`) |
+| `paper_results/<genotype>/` | Analysis results reported in the paper (see `data/README.md`) |
 
 ## Input format
 
@@ -69,10 +69,10 @@ jupyter notebook PIP_FUCCI_analysis.ipynb
 
 Set `GENOTYPE` in the settings cell and run all cells.
 
-- By default the published exclusions are applied.
+- By default used exclusions are applied.
 - Set `REDO_MANUAL_REVIEW = True` to curate the cells interactively instead.
 
-Outputs (CSVs and SVG/PDF figures) are written to `results/<genotype>/`. With the included data and exclusion lists, they reproduce the files in `published_results/<genotype>/`.
+Outputs (CSVs and SVG/PDF figures) are written to `results/<genotype>/`. With the included data and exclusion lists, they reproduce the files in `paper_results/<genotype>/`.
 
 ## Requirements
 
